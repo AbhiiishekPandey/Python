@@ -1,34 +1,68 @@
-# 🔢 Menu-Driven Calculator
+# 🐍 Python Programs Collection
 
-A simple yet comprehensive menu-driven calculator built in Python that performs various mathematical operations through an interactive command-line interface.
+A collection of beginner-friendly Python programs demonstrating fundamental programming concepts with clean code and user-friendly interfaces.
 
-## ✨ Features
+## 📚 Programs Included
 
-- **Six Mathematical Operations**:
-  - ➕ Addition
-  - ➖ Subtraction
-  - ✖️ Multiplication
-  - ➗ Division
-  - 🔺 Power (Exponentiation)
-  - 📐 Modulus
+### 1. 🔢 Menu-Driven Calculator
+A comprehensive calculator with multiple mathematical operations accessible through an interactive menu.
 
-- **User-Friendly Interface**:
-  - Clear, formatted menu display
-  - Interactive prompts
-  - Beautiful output formatting with emojis
-  - Option to perform multiple calculations
+**Features:**
+- Six operations: Addition, Subtraction, Multiplication, Division, Power, Modulus
+- Input validation and error handling
+- Division by zero protection
+- Clean, formatted output
+- Loop to perform multiple calculations
 
-- **Robust Error Handling**:
-  - Input validation for numeric values
-  - Division by zero protection
-  - Modulus by zero protection
-  - Graceful handling of invalid menu choices
-  - Keyboard interrupt handling (Ctrl+C)
+**Usage:**
+```bash
+python calculator.py
+```
+
+**Example:**
+```
+Enter choice (1-7): 1
+Enter first number: 4
+Enter second number: 5
+------------------------------
+Result: 4.0 + 5.0 = 9.0
+------------------------------
+```
+
+---
+
+### 2. 🎓 JEE Exam Eligibility Checker
+Determines student eligibility for JEE exam based on Class 12 percentage (minimum 75% required).
+
+**Features:**
+- Student name input with validation (letters only)
+- Percentage validation (0-100 range)
+- Clear eligibility status display
+- Shows percentage shortfall if not eligible
+- Option to check multiple students
+
+**Usage:**
+```bash
+python jee_eligibility_checker.py
+```
+
+**Example:**
+```
+Enter Student Name: Abhishek Pandey
+Enter Class 12 Percentage: 80
+
+---------- RESULT ----------
+Name       : Abhishek Pandey
+Percentage : 80.0%
+Status     : ✅ ELIGIBLE for JEE
+----------------------------
+```
+
+---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-
 - Python 3.x installed on your system
 
 ### Installation
@@ -39,92 +73,42 @@ git clone https://github.com/AbhiiishekPandey/Python.git
 cd Python
 ```
 
-2. Run the calculator:
+2. Run any program:
 ```bash
 python calculator.py
+# or
+python jee_eligibility_checker.py
 ```
 
-## 💻 Usage
+## 🏗️ Code Quality
 
-1. **Start the program**: Run `python calculator.py`
+All programs follow best practices:
+- ✅ Clean, readable code
+- ✅ Descriptive variable names
+- ✅ Comprehensive input validation
+- ✅ Error handling
+- ✅ User-friendly output
+- ✅ Comments and documentation
+- ✅ Beginner-friendly structure
 
-2. **Select an operation**: Choose from the menu (1-7)
-   ```
-   1. Addition (+)
-   2. Subtraction (-)
-   3. Multiplication (*)
-   4. Division (/)
-   5. Power (^)
-   6. Modulus (%)
-   7. Exit
-   ```
+## 📖 Learning Objectives
 
-3. **Enter numbers**: Input two numbers when prompted
-
-4. **View result**: The calculator displays the operation and result
-
-5. **Continue or Exit**: Choose to perform another calculation or exit
-
-### Example
-
-```
-Enter your choice (1-7): 1
-Enter first number: 15
-Enter second number: 25
-
-──────────────────────────────────────────────────
-📊 Result: 15.0 + 25.0 = 40.0
-──────────────────────────────────────────────────
-
-Do you want to perform another calculation? (y/n): n
-```
-
-## 🏗️ Code Structure
-
-The project follows clean coding principles with:
-
-- **Modular Functions**: Each operation is implemented as a separate function
-- **Input Validation**: Comprehensive error handling for user inputs
-- **Clean Architecture**: Well-organized code with clear separation of concerns
-- **Documentation**: Detailed comments and docstrings
-
-## 📝 Functions
-
-| Function | Description |
-|----------|-------------|
-| `add(a, b)` | Returns the sum of two numbers |
-| `subtract(a, b)` | Returns the difference between two numbers |
-| `multiply(a, b)` | Returns the product of two numbers |
-| `divide(a, b)` | Returns the quotient (with zero-division check) |
-| `power(a, b)` | Returns a raised to the power of b |
-| `modulus(a, b)` | Returns the remainder (with zero-modulus check) |
-| `display_menu()` | Shows the calculator menu |
-| `get_numbers()` | Gets and validates user input |
-| `main()` | Main program loop |
-
-## 🛡️ Error Handling
-
-- **Invalid Input**: Prompts user to enter valid numbers if non-numeric input is detected
-- **Division by Zero**: Returns error message instead of crashing
-- **Modulus by Zero**: Returns error message for invalid operations
-- **Invalid Menu Choice**: Guides user to select valid options (1-7)
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
+These programs demonstrate:
+- Functions and modular programming
+- Input validation and error handling
+- Conditional statements (if/else)
+- Loops (while, for)
+- String formatting and manipulation
+- User interaction and UX design
 
 ## 👨‍💻 Author
 
 **Abhishek Pandey**
 - GitHub: [@AbhiiishekPandey](https://github.com/AbhiiishekPandey)
 
-## 📄 License
+## 🌟 Show Your Support
 
-This project is open source and available under the MIT License.
-
-## 🌟 Show your support
-
-Give a ⭐️ if you like this project!
+Give a ⭐️ if these programs helped you learn!
 
 ---
 
